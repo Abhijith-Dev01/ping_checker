@@ -1,0 +1,16 @@
+[package]
+name = "ping_checker"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = { version="1.0",features=['derive']} 
+serde_json = "1.0"
+reqwest = {version="0.11", features=['blocking','rustls-tls']}
+log = "0.4"
+env_logger = "0.10"
+flexi_logger ="0.25"
+influxdb2 = "0.5"
+tokio = {version="1",features=['full']}
+chrono =  "0.4"
+futures = "0.3"

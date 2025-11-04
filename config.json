@@ -1,0 +1,14 @@
+{
+  "influxdb":{
+    "url":"http://localhost:8086",
+    "org":"myorg",
+    "token":"aty1nEstI19xkS596yY9024ZzAQ-acxa_QGWP5HMzKreYz8MUpgPUjLKZZYrHfhhKdtJdtupMgYc47GLRwPXSA==",
+    "bucket":"ping_checker"
+  },
+  "websites":{
+    "Google": "google.com",
+    "YouTube": "youtube.com",
+    "GitHub": "github.com",
+    "Wikipedia": "wikipedia.org"
+}
+}
